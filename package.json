@@ -1,0 +1,21 @@
+{
+  "name": "xh-minimax-gen-audio",
+  "version": "1.0.0",
+  "description": "OpenClaw/Cursor compatible MiniMax async TTS skill package.",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "openclaw",
+    "minimax",
+    "tts",
+    "audio"
+  ],
+  "files": [
+    "SKILL.md",
+    "skill.yaml",
+    "scripts",
+    "requirements.txt",
+    ".env.example",
+    "README.md"
+  ]
+}

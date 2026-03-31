@@ -1,0 +1,31 @@
+name: xh-minimax-gen-audio
+version: 1.0.0
+author: xh-minimax-gen-audio
+description: >-
+  MiniMax 异步语音合成与音色管理 skill。支持文本/文件输入、任务轮询、音频下载、音色查询与删除。
+  通过 .env 提供 MINIMAX_API_KEY。
+license: MIT
+
+permissions:
+  - network
+  - filesystem
+  - shell
+
+config:
+  MINIMAX_API_KEY:
+    type: string
+    required: true
+    description: "MiniMax API Key，建议放在项目根目录 .env"
+    secret: true
+
+entryPoint:
+  type: shell
+  path: scripts/minimax_gen_audio.py
+
+triggers:
+  keywords:
+    - minimax
+    - tts
+    - 语音合成
+    - text to speech
+    - 音色
